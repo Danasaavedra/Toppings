@@ -1,0 +1,36 @@
+* {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+body {
+    display: flex;
+    justify-content: center;
+    background: url(img/gfgye.jpg)no-repeat center/cover;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+    margin-top:12%;
+    background-color: pink;
+    border: 3px solid black;
+    align-items: center;
+
+    
+}
+h1 {
+    font-style: italic;
+    text-align: center;
+}
+
+button {
+    border-radius: 5px;
+    width: 50%;
+    margin: 4%;
+    font-size: 1.5vw;
+    cursor: pointer;
+}
+
+
+
+
